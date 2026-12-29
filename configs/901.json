@@ -1,0 +1,34 @@
+{
+  "id": "901",
+  "title": "成績資料",
+  "statement": "請撰寫一程式，將使用者輸入的五筆資料寫入到write.txt（若不存在，則讓程式建立它），每一筆資料為一行，包含學生名字和期末總分，以空白隔開。檔案寫入完成後要關閉。",
+  "reference": "9/901.py",
+  "example_submission": "archived/PYA901.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": [
+      "write.txt"
+    ]
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "Leon 87\nBen 90\nSam 77\nKaren 92\nKelena 92\n",
+      "expected_stdout": "",
+      "expected_files": {
+        "write.txt": "Leon 87\nBen 90\nSam 77\nKaren 92\nKelena 92\n"
+      }
+    },
+    {
+      "id": "utf8",
+      "stdin": "阿圓 100\n小狐 0\n明 75\n小安 75\n晨 88\n",
+      "expected_stdout": "",
+      "expected_files": {
+        "write.txt": "阿圓 100\n小狐 0\n明 75\n小安 75\n晨 88\n"
+      }
+    }
+  ]
+}

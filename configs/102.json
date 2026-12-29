@@ -1,0 +1,34 @@
+{
+  "id": "102",
+  "title": "浮點數格式化輸出",
+  "statement": "請撰寫一程式，輸入四個分別含有小數1到4位的浮點數，然後將這四個浮點數以欄寬為7、欄與欄間隔一個空白字元、每列印兩個的方式，先列印向右靠齊，再列印向左靠齊，左右皆以直線 |（Vertical bar）作為邊界。\n\n提示：輸出浮點數到小數點後第二位。",
+  "reference": "1/102.py",
+  "example_submission": "archived/PYA102.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "23.12\n395.3\n100.4617\n564.329\n",
+      "expected_stdout": "|  23.12  395.30|\n| 100.46  564.33|\n|23.12   395.30 |\n|100.46  564.33 |\n",
+      "expected_files": {}
+    },
+    {
+      "id": "padding",
+      "stdin": "0.0\n1.20\n12.345\n123.4567\n",
+      "expected_stdout": "|   0.00    1.20|\n|  12.35  123.46|\n|0.00    1.20   |\n|12.35   123.46 |\n",
+      "expected_files": {}
+    },
+    {
+      "id": "carry",
+      "stdin": "9.9999\n99.999\n999.99\n1000.0\n",
+      "expected_stdout": "|  10.00  100.00|\n| 999.99 1000.00|\n|10.00   100.00 |\n|999.99  1000.00|\n",
+      "expected_files": {}
+    }
+  ]
+}

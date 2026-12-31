@@ -1,0 +1,40 @@
+{
+  "id": "205",
+  "title": "字元判斷",
+  "statement": "請使用選擇敘述撰寫一程式，讓使用者輸入一個字元，判斷它是包括大、小寫的英文字母（alphabet）、數字（number）、或者其它字元（symbol）。例如：a為英文字母、9為數字、$為其它字元。",
+  "reference": "2/205.py",
+  "example_submission": null,
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "P\n",
+      "expected_stdout": "P is an alphabet.\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "5\n",
+      "expected_stdout": "5 is a number.\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "#\n",
+      "expected_stdout": "# is a symbol.\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case3",
+      "stdin": "a\n",
+      "expected_stdout": "a is an alphabet.\n",
+      "expected_files": {}
+    }
+  ]
+}

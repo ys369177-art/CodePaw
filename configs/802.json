@@ -1,0 +1,28 @@
+{
+  "id": "802",
+  "title": "字元對應",
+  "statement": "請撰寫一程式，要求使用者輸入一字串，顯示該字串每個字元的對應ASCII碼及其總和。",
+  "reference": "8/802.py",
+  "example_submission": "archived/PYA802.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "Kingdom\n",
+      "expected_stdout": "ASCII code for 'K' is 75\nASCII code for 'i' is 105\nASCII code for 'n' is 110\nASCII code for 'g' is 103\nASCII code for 'd' is 100\nASCII code for 'o' is 111\nASCII code for 'm' is 109\n713\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "AbZ\n",
+      "expected_stdout": "ASCII code for 'A' is 65\nASCII code for 'b' is 98\nASCII code for 'Z' is 90\n253\n",
+      "expected_files": {}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "110",
+  "title": "正n邊形面積計算",
+  "statement": "請撰寫一程式，讓使用者輸入兩個正數n、s，代表正n邊形之邊長為s，計算並輸出此正n邊形之面積（Area）。\n\n提示1：建議使用import math模組的math.pow及math.tan\n提示2：正n邊形面積的公式如下：Area = n*math.pow(s, 2))/(4*math.tan(math.pi/n))\n提示3：輸出浮點數到小數點後第四位",
+  "reference": "1/110.py",
+  "example_submission": "archived/PYA110.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "8\n6\n",
+      "expected_stdout": "Area = 173.8234\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "3\n2\n",
+      "expected_stdout": "Area = 1.7321\n",
+      "expected_files": {}
+    }
+  ]
+}

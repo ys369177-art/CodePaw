@@ -1,0 +1,46 @@
+{
+  "id": "208",
+  "title": "十進位換算",
+  "statement": "請使用選擇敘述撰寫一程式，讓使用者輸入一個十進位整數num(0 ≤ num ≤ 15)，將num轉換成十六進位值。\n\n提示：轉換規則 = 十進位0~9的十六進位值為其本身，十進位10~15的十六進位值為A~F。",
+  "reference": "2/208.py",
+  "example_submission": "archived/PYA208.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "13\n",
+      "expected_stdout": "D\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "0\n",
+      "expected_stdout": "0\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "9\n",
+      "expected_stdout": "9\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case3",
+      "stdin": "10\n",
+      "expected_stdout": "A\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case4",
+      "stdin": "15\n",
+      "expected_stdout": "F\n",
+      "expected_files": {}
+    }
+  ]
+}

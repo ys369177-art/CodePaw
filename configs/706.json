@@ -1,0 +1,28 @@
+{
+  "id": "706",
+  "title": "全字母句",
+  "statement": "全字母句（Pangram）是英文字母表所有的字母都出現至少一次（最好只出現一次）的句子。請撰寫一程式，要求使用者輸入一正整數k（代表有k筆測試資料），每一筆測試資料為一句子，程式判斷該句子是否為Pangram，並印出對應結果True（若是）或False（若不是）。\n\n提示：不區分大小寫字母",
+  "reference": "7/706.py",
+  "example_submission": "archived/PYA706.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "case1",
+      "stdin": "1\nabc\n",
+      "expected_stdout": "False\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "2\nThe quick brown fox jumps over the lazy dog\nCodePaw\n",
+      "expected_stdout": "True\nFalse\n",
+      "expected_files": {}
+    }
+  ]
+}

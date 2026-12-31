@@ -1,0 +1,28 @@
+{
+  "id": "608",
+  "title": "最大最小值索引",
+  "statement": "請撰寫一程式，讓使用者建立一個3*3的矩陣，其內容為從鍵盤輸入的整數（不重複），接著輸出矩陣最大值與最小值的索引。",
+  "reference": "6/608.py",
+  "example_submission": "archived/PYA608.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "6\n4\n8\n39\n12\n3\n-3\n49\n33\n",
+      "expected_stdout": "Index of the largest number 49 is: (2, 1)\nIndex of the smallest number -3 is: (2, 0)\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "9\n8\n7\n6\n5\n4\n3\n2\n1\n",
+      "expected_stdout": "Index of the largest number 9 is: (0, 0)\nIndex of the smallest number 1 is: (2, 2)\n",
+      "expected_files": {}
+    }
+  ]
+}

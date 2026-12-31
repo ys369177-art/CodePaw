@@ -1,0 +1,28 @@
+{
+  "id": "103",
+  "title": "字串格式化輸出",
+  "statement": "請撰寫一程式，輸入四個單字，然後將這四個單字以欄寬為10、欄與欄間隔一個空白字元、每列印兩個的方式，先列印向右靠齊，再列印向左靠齊，左右皆以直線 |（Vertical bar）作為邊界。",
+  "reference": "1/103.py",
+  "example_submission": null,
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "I\nenjoy\nlearning\nPython\n",
+      "expected_stdout": "|         I      enjoy|\n|  learning     Python|\n|I          enjoy     |\n|learning   Python    |\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "A\nGo\nCodePaw\nHello\n",
+      "expected_stdout": "|         A         Go|\n|   CodePaw      Hello|\n|A          Go        |\n|CodePaw    Hello     |\n",
+      "expected_files": {}
+    }
+  ]
+}

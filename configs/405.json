@@ -1,0 +1,28 @@
+{
+  "id": "405",
+  "title": "不定數迴圈-分數等級",
+  "statement": "請撰寫一程式，以不定數迴圈的方式輸入一個正整數（代表分數），之後根據以下分數與GPA的對照表，印出其所對應的GPA。假設此不定數迴圈輸入-9999則會結束此迴圈。標準如下表所示：\n\n分　數     GPA\n90 ~ 100        A\n80 ~ 89 B\n70 ~ 79 C\n60 ~ 69 D\n0 ~ 59  E",
+  "reference": "4/405.py",
+  "example_submission": "archived/PYA405.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "case1",
+      "stdin": "80\n-9999\n",
+      "expected_stdout": "B\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "59\n60\n70\n90\n100\n-9999\n",
+      "expected_stdout": "E\nD\nC\nA\nA\n",
+      "expected_files": {}
+    }
+  ]
+}

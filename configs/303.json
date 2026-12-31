@@ -1,0 +1,28 @@
+{
+  "id": "303",
+  "title": "迴圈數值相乘",
+  "statement": "請使用迴圈敘述撰寫一程式，讓使用者輸入一個正整數（<100），然後以三角形的方式依序輸出此數的相乘結果。\n\n提示：輸出欄寬為4，且需靠右對齊。",
+  "reference": "3/303.py",
+  "example_submission": "archived/PYA303.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "5\n",
+      "expected_stdout": "   1\n   2   4\n   3   6   9\n   4   8  12  16\n   5  10  15  20  25\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "1\n",
+      "expected_stdout": "   1\n",
+      "expected_files": {}
+    }
+  ]
+}

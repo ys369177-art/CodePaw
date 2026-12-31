@@ -1,0 +1,28 @@
+{
+  "id": "504",
+  "title": "次方計算",
+  "statement": "請撰寫一程式，讓使用者輸入兩個整數，接著呼叫函式compute()，此函式接收兩個參數a、b，並回傳 a 的 b 次方。",
+  "reference": "5/504.py",
+  "example_submission": "archived/PYA504.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "14\n3\n",
+      "expected_stdout": "2744\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "5\n0\n",
+      "expected_stdout": "1\n",
+      "expected_files": {}
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "903",
+  "title": "成績資料",
+  "statement": "請撰寫一程式，要求使用者輸入五個人的名字並加入到data.txt的尾端。之後再顯示此檔案的內容。",
+  "reference": "9/903.py",
+  "example_submission": "archived/PYA903.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": [
+      "data.txt"
+    ]
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "Daisy\nKelvin\nTom\nJoyce\nSarah\n",
+      "expected_stdout": "Append completed!\nContent of \"data.txt\":\nBen\nCathy\nTony\nDaisy\nKelvin\nTom\nJoyce\nSarah\n\n",
+      "expected_files": {
+        "data.txt": "Ben\nCathy\nTony\nDaisy\nKelvin\nTom\nJoyce\nSarah\n"
+      },
+      "input_files": {
+        "data.txt": "Ben\nCathy\nTony"
+      }
+    },
+    {
+      "id": "case1",
+      "stdin": "A\nB\nC\nD\nE\n",
+      "expected_stdout": "Append completed!\nContent of \"data.txt\":\nBen\nCathy\nTony\nA\nB\nC\nD\nE\n\n",
+      "expected_files": {
+        "data.txt": "Ben\nCathy\nTony\nA\nB\nC\nD\nE\n"
+      },
+      "input_files": {
+        "data.txt": "Ben\nCathy\nTony"
+      }
+    }
+  ]
+}

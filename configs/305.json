@@ -1,0 +1,28 @@
+{
+  "id": "305",
+  "title": "數字反轉",
+  "statement": "請撰寫一程式，讓使用者輸入一個正整數，將此數值以反轉的順序輸出。",
+  "reference": "3/305.py",
+  "example_submission": "archived/PYA305.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "31283\n",
+      "expected_stdout": "38213\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "1002\n",
+      "expected_stdout": "2001\n",
+      "expected_files": {}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "501",
+  "title": "訊息顯示",
+  "statement": "請撰寫一程式，呼叫函式compute()，該函式功能為讓使用者輸入系別（Department）、學號（Student ID）和姓名（Name）並顯示這些訊息。",
+  "reference": "5/501.py",
+  "example_submission": "archived/PYA501.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "Information Management\n123456789\nTina Chen\n",
+      "expected_stdout": "Department: Information Management\nStudent ID: 123456789\nName: Tina Chen\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "CS\n00123\nFox\n",
+      "expected_stdout": "Department: CS\nStudent ID: 00123\nName: Fox\n",
+      "expected_files": {}
+    }
+  ]
+}

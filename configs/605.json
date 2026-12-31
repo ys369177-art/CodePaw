@@ -1,0 +1,28 @@
+{
+  "id": "605",
+  "title": "成績計算",
+  "statement": "請撰寫一程式，讓使用者輸入十個成績，接下來將十個成績中最小和最大值（最小、最大值不重複）以外的成績作加總及平均，並輸出結果。\n\n提示：平均值輸出到小數點後第二位。",
+  "reference": "6/605.py",
+  "example_submission": "archived/PYA605.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "89\n78\n67\n80\n75\n98\n77\n89\n76\n60\n",
+      "expected_stdout": "631\n78.88\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "80\n80\n80\n80\n80\n80\n80\n80\n80\n80\n",
+      "expected_stdout": "640\n80.00\n",
+      "expected_files": {}
+    }
+  ]
+}

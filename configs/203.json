@@ -1,0 +1,40 @@
+{
+  "id": "203",
+  "title": "閏年判斷",
+  "statement": "請使用選擇敘述撰寫一程式，讓使用者輸入一個西元年份，然後判斷它是否為閏年（leap year）或平年。其判斷規則為：每四年一閏，每百年不閏，但每四百年也一閏。",
+  "reference": "2/203.py",
+  "example_submission": null,
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "1992\n",
+      "expected_stdout": "1992 is a leap year.\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "1900\n",
+      "expected_stdout": "1900 is not a leap year.\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "2000\n",
+      "expected_stdout": "2000 is a leap year.\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case3",
+      "stdin": "2023\n",
+      "expected_stdout": "2023 is not a leap year.\n",
+      "expected_files": {}
+    }
+  ]
+}

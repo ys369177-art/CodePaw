@@ -1,0 +1,28 @@
+{
+  "id": "105",
+  "title": "矩形面積計算",
+  "statement": "請撰寫一程式，輸入兩個正數，代表一矩形之寬和高，計算並輸出此矩形之高（Height）、寬（Width）、周長（Perimeter）及面積（Area）。\n\n提示：輸出浮點數到小數點後第二位。",
+  "reference": "1/105.py",
+  "example_submission": null,
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "23.5\n19\n",
+      "expected_stdout": "Height = 23.50\nWidth = 19.00\nPerimeter = 85.00\nArea = 446.50\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "1\n1\n",
+      "expected_stdout": "Height = 1.00\nWidth = 1.00\nPerimeter = 4.00\nArea = 1.00\n",
+      "expected_files": {}
+    }
+  ]
+}

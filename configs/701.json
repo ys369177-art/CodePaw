@@ -1,0 +1,28 @@
+{
+  "id": "701",
+  "title": "串列數組轉換",
+  "statement": "請撰寫一程式，輸入數個整數並儲存至串列中，以輸入-9999為結束點（串列中不包含-9999），再將此串列轉換成數組，最後顯示該數組以及其長度（Length）、最大值（Max）、最小值（Min）、總和（Sum）。",
+  "reference": "7/701.py",
+  "example_submission": "archived/PYA701.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "-4\n0\n37\n19\n26\n-43\n9\n-9999\n",
+      "expected_stdout": "(-4, 0, 37, 19, 26, -43, 9)\nLength: 7\nMax: 37\nMin: -43\nSum: 44\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "5\n-9999\n",
+      "expected_stdout": "(5,)\nLength: 1\nMax: 5\nMin: 5\nSum: 5\n",
+      "expected_files": {}
+    }
+  ]
+}

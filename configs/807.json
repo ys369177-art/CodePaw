@@ -1,0 +1,28 @@
+{
+  "id": "807",
+  "title": "字串加總",
+  "statement": "請撰寫一程式，要求使用者輸入一字串，該字串為五個數字，以空白隔開。請將此五個數字加總（Total）並計算平均（Average）。",
+  "reference": "8/807.py",
+  "example_submission": "archived/PYA807.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "-2 34 18 29 -56\n",
+      "expected_stdout": "Total = 23\nAverage = 4.6\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "1 2 3 4\n",
+      "expected_stdout": "Total = 10\nAverage = 2.5\n",
+      "expected_files": {}
+    }
+  ]
+}

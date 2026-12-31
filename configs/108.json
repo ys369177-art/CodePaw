@@ -1,0 +1,28 @@
+{
+  "id": "108",
+  "title": "座標距離計算",
+  "statement": "請撰寫一程式，讓使用者輸入四個數字x1、y1、x2、y2，分別代表兩個點的座標(x1, y1)、(x2, y2)。計算並輸出這兩點的座標與其歐式距離。\n\n提示1：歐式距離 ((x1-x2)+(y1-y2))**0.5\n提示2：兩座標的歐式距離，輸出到小數點後第4位",
+  "reference": "1/108.py",
+  "example_submission": "archived/PYA108.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "2\n1\n5.5\n8\n",
+      "expected_stdout": "( 2 , 1 )\n( 5.5 , 8 )\nDistance = 7.8262\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "-3\n-4\n0\n0\n",
+      "expected_stdout": "( -3 , -4 )\n( 0 , 0 )\nDistance = 5.0000\n",
+      "expected_files": {}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "703",
+  "title": "數組條件判斷",
+  "statement": "請撰寫一程式，輸入一些字串至數組（至少輸入五個字串），以字串\"end\"為結束點（數組中不包含字串\"end\"）。接著輸出該數組，再分別顯示該數組的第一個元素到第三個元素和倒數三個元素。",
+  "reference": "7/703.py",
+  "example_submission": "archived/PYA703.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "president\ndean\nchair\nstaff\nteacher\nstudent\nend\n",
+      "expected_stdout": "('president', 'dean', 'chair', 'staff', 'teacher', 'student')\n('president', 'dean', 'chair')\n('staff', 'teacher', 'student')\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "a\nb\nc\nd\ne\nend\n",
+      "expected_stdout": "('a', 'b', 'c', 'd', 'e')\n('a', 'b', 'c')\n('c', 'd', 'e')\n",
+      "expected_files": {}
+    }
+  ]
+}

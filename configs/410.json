@@ -1,0 +1,28 @@
+{
+  "id": "410",
+  "title": "繪製等腰三角形",
+  "statement": "請撰寫一程式，依照使用者輸入的n，畫出對應的等腰三角形。",
+  "reference": "4/410.py",
+  "example_submission": "archived/PYA410.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "7\n",
+      "expected_stdout": "      *\n     ***\n    *****\n   *******\n  *********\n ***********\n*************\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "1\n",
+      "expected_stdout": "*\n",
+      "expected_files": {}
+    }
+  ]
+}

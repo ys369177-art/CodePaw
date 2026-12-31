@@ -1,0 +1,46 @@
+{
+  "id": "207",
+  "title": "折扣方案",
+  "statement": "請使用選擇敘述撰寫一程式，要求使用者輸入購物金額，購物金額需大於8,000（含）以上，並顯示折扣優惠後的實付金額。購物金額折扣方案如下表所示：\n\n金　　額    折　扣\n8,000（含）以上      9.5折\n18,000（含）以上     9折\n28,000（含）以上     8折\n38,000（含）以上     7折",
+  "reference": "2/207.py",
+  "example_submission": null,
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "12000\n",
+      "expected_stdout": "11400.0\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "8000\n",
+      "expected_stdout": "7600.0\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "18000\n",
+      "expected_stdout": "16200.0\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case3",
+      "stdin": "28000\n",
+      "expected_stdout": "22400.0\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case4",
+      "stdin": "38000\n",
+      "expected_stdout": "26600.0\n",
+      "expected_files": {}
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "910",
+  "title": "學生基本資料",
+  "statement": "請撰寫一程式，要求使用者讀入read.dat（以UTF-8編碼格式讀取），第一列為欄位名稱，第二列之後是個人記錄。請輸出檔案內容並顯示男生人數和女生人數（根據\"性別\"欄位，0為女性、1為男性）。",
+  "reference": "9/910.py",
+  "example_submission": null,
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "",
+      "expected_stdout": "學號 姓名 性別 科系\n\n101 陳小華 0 餐旅管理\n\n202 李小安 1 廣告\n\n303 張小威 1 英文\n\n404 羅小美 0 法文\n\n505 陳小凱 1 日文\nNumber of males: 3\nNumber of females: 2\n",
+      "expected_files": {},
+      "input_files": {
+        "read.dat": "學號 姓名 性別 科系\n101 陳小華 0 餐旅管理\n202 李小安 1 廣告\n303 張小威 1 英文\n404 羅小美 0 法文\n505 陳小凱 1 日文"
+      }
+    },
+    {
+      "id": "case1",
+      "stdin": "",
+      "expected_stdout": "學號 姓名 性別 科系\n\n001 小圓 0 資工\n\n002 小狐 1 心理\nNumber of males: 1\nNumber of females: 1\n",
+      "expected_files": {},
+      "input_files": {
+        "read.dat": "學號 姓名 性別 科系\n001 小圓 0 資工\n002 小狐 1 心理"
+      }
+    }
+  ]
+}

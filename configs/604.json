@@ -1,0 +1,28 @@
+{
+  "id": "604",
+  "title": "眾數",
+  "statement": "請撰寫一程式，讓使用者輸入十個整數作為樣本數，輸出眾數（樣本中出現最多次的數字）及其出現的次數。\n\n提示：假設樣本中只有一個眾數。",
+  "reference": "6/604.py",
+  "example_submission": "archived/PYA604.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "34\n18\n22\n32\n18\n29\n30\n38\n42\n18\n",
+      "expected_stdout": "18\n3\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "2\n2\n2\n3\n3\n4\n5\n6\n7\n8\n",
+      "expected_stdout": "2\n3\n",
+      "expected_files": {}
+    }
+  ]
+}

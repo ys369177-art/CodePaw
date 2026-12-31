@@ -1,0 +1,28 @@
+{
+  "id": "709",
+  "title": "詞典排序",
+  "statement": "請撰寫一程式，輸入一顏色詞典color_dict（以輸入鍵值\"end\"作為輸入結束點，詞典中將不包含鍵值\"end\"），再根據key值的字母由小到大排序並輸出。",
+  "reference": "7/709.py",
+  "example_submission": "archived/PYA709.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "case1",
+      "stdin": "b\nblue\na\nred\nend\n",
+      "expected_stdout": "Key: Value: Key: Value: Key: a: red\nb: blue\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "c\ncyan\nend\n",
+      "expected_stdout": "Key: Value: Key: c: cyan\n",
+      "expected_files": {}
+    }
+  ]
+}

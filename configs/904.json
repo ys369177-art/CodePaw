@@ -1,0 +1,34 @@
+{
+  "id": "904",
+  "title": "資料計算",
+  "statement": "請撰寫一程式，讀取read.txt（每一列的格式為名字和身高、體重，以空白分隔）並顯示檔案內容、所有人的平均身高、平均體重以及最高者、最重者。\n\n提示：輸出浮點數到小數點後第二位。",
+  "reference": "9/904.py",
+  "example_submission": "archived/PYA904.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "",
+      "expected_stdout": "Ben 175 65\n\nCathy 155 55\n\nTony 172 75\nAverage height: 167.33\nAverage weight: 65.00\nThe tallest is Ben with 175.00cm\nThe heaviest is Tony with 75.00kg\n",
+      "expected_files": {},
+      "input_files": {
+        "read.txt": "Ben 175 65\nCathy 155 55\nTony 172 75"
+      }
+    },
+    {
+      "id": "case1",
+      "stdin": "",
+      "expected_stdout": "Lin 180 60\n\nChen 165 70\nAverage height: 172.50\nAverage weight: 65.00\nThe tallest is Lin with 180.00cm\nThe heaviest is Chen with 70.00kg\n",
+      "expected_files": {},
+      "input_files": {
+        "read.txt": "Lin 180 60\nChen 165 70"
+      }
+    }
+  ]
+}

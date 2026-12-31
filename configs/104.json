@@ -1,0 +1,28 @@
+{
+  "id": "104",
+  "title": "圓形面積計算",
+  "statement": "請撰寫一程式，輸入一圓的半徑，並加以計算此圓之面積和周長，最後請印出此圓的半徑（Radius）、周長（Perimeter）和面積（Area）。\n\n提示1：需import math模組，並使用math.pi。\n提示2：輸出浮點數到小數點後第二位。",
+  "reference": "1/104.py",
+  "example_submission": "archived/PYA104.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "10\n",
+      "expected_stdout": "Radius = 10.00\nPerimeter = 62.83\nArea = 314.16\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "2.5\n",
+      "expected_stdout": "Radius = 2.50\nPerimeter = 15.71\nArea = 19.63\n",
+      "expected_files": {}
+    }
+  ]
+}

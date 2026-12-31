@@ -1,0 +1,28 @@
+{
+  "id": "806",
+  "title": "字元次數計算",
+  "statement": "請撰寫一程式，讓使用者輸入一字串和一字元，並將此字串及字元作為參數傳遞給名為compute()的函式，此函式將回傳該字串中指定字元出現的次數，接著再輸出結果。",
+  "reference": "8/806.py",
+  "example_submission": "archived/PYA806.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "Our country is beautiful\nu\n",
+      "expected_stdout": "u occurs 4 time(s)\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "Banana\nz\n",
+      "expected_stdout": "z occurs 0 time(s)\n",
+      "expected_files": {}
+    }
+  ]
+}

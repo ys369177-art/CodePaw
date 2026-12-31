@@ -1,0 +1,34 @@
+{
+  "id": "404",
+  "title": "數字反轉判斷",
+  "statement": "請撰寫一程式，讓使用者輸入一個正整數，將此正整數以反轉的順序輸出，並判斷如輸入0，則輸出為0。",
+  "reference": "4/404.py",
+  "example_submission": "archived/PYA404.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "31283\n",
+      "expected_stdout": "38213\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "0\n",
+      "expected_stdout": "0\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "102\n",
+      "expected_stdout": "201\n",
+      "expected_files": {}
+    }
+  ]
+}

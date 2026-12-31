@@ -1,0 +1,28 @@
+{
+  "id": "803",
+  "title": "倒數三個詞",
+  "statement": "請撰寫一程式，讓使用者輸入一個句子（至少有五個詞，以空白隔開），並輸出該句子倒數三個詞。",
+  "reference": "8/803.py",
+  "example_submission": "archived/PYA803.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "Many foreign students study in FJU\n",
+      "expected_stdout": "study in FJU\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "One two three four five\n",
+      "expected_stdout": "three four five\n",
+      "expected_files": {}
+    }
+  ]
+}

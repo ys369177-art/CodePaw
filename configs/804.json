@@ -1,0 +1,28 @@
+{
+  "id": "804",
+  "title": "大寫轉換",
+  "statement": "請撰寫一程式，讓使用者輸入一字串，分別將該字串轉換成全部大寫以及每個字的第一個字母大寫。",
+  "reference": "8/804.py",
+  "example_submission": "archived/PYA804.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "learning python is funny\n",
+      "expected_stdout": "LEARNING PYTHON IS FUNNY\nLearning Python Is Funny\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "hello WoRLD\n",
+      "expected_stdout": "HELLO WORLD\nHello World\n",
+      "expected_files": {}
+    }
+  ]
+}

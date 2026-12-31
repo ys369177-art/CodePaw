@@ -1,0 +1,28 @@
+{
+  "id": "101",
+  "title": "整數格式化輸出",
+  "statement": "請撰寫一程式，輸入四個整數，然後將這四個整數以欄寬為5、欄與欄間隔一個空白字元，再以每列印兩個的方式，先列印向右靠齊，再列印向左靠齊，左右皆以直線 |（Vertical bar）作為邊界。",
+  "reference": "1/101.py",
+  "example_submission": null,
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "85\n4\n299\n478\n",
+      "expected_stdout": "|   85     4|\n|  299   478|\n|85    4    |\n|299   478  |\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "1\n22\n333\n4444\n",
+      "expected_stdout": "|    1    22|\n|  333  4444|\n|1     22   |\n|333   4444 |\n",
+      "expected_files": {}
+    }
+  ]
+}

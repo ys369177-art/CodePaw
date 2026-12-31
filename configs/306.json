@@ -1,0 +1,28 @@
+{
+  "id": "306",
+  "title": "迴圈階乘計算",
+  "statement": "請使用迴圈敘述撰寫一程式，讓使用者輸入一個正整數n，利用迴圈計算並輸出n!的值。",
+  "reference": "3/306.py",
+  "example_submission": "archived/PYA306.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "15\n",
+      "expected_stdout": "1307674368000\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "1\n",
+      "expected_stdout": "1\n",
+      "expected_files": {}
+    }
+  ]
+}

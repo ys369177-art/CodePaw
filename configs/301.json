@@ -1,0 +1,28 @@
+{
+  "id": "301",
+  "title": "迴圈整數連加",
+  "statement": "請使用迴圈敘述撰寫一程式，讓使用者輸入兩個正整數a、b（a < b），利用迴圈計算從a開始連加到b的總和。例如：輸入a=1、b=100，則輸出結果為5050（1 + 2 + … + 100 = 5050）。",
+  "reference": "3/301.py",
+  "example_submission": "archived/PYA301.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "66\n666\n",
+      "expected_stdout": "219966\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "1\n2\n",
+      "expected_stdout": "3\n",
+      "expected_files": {}
+    }
+  ]
+}

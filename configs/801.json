@@ -1,0 +1,28 @@
+{
+  "id": "801",
+  "title": "字串索引",
+  "statement": "請撰寫一程式，要求使用者輸入一字串，顯示該字串每個字元的索引。",
+  "reference": "8/801.py",
+  "example_submission": "archived/PYA801.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "Sandwich\n",
+      "expected_stdout": "Index of 'S': 0\nIndex of 'a': 1\nIndex of 'n': 2\nIndex of 'd': 3\nIndex of 'w': 4\nIndex of 'i': 5\nIndex of 'c': 6\nIndex of 'h': 7\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "A b\n",
+      "expected_stdout": "Index of 'A': 0\nIndex of ' ': 1\nIndex of 'b': 2\n",
+      "expected_files": {}
+    }
+  ]
+}

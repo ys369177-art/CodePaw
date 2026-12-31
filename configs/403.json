@@ -1,0 +1,28 @@
+{
+  "id": "403",
+  "title": "倍數總和計算",
+  "statement": "請撰寫一程式，讓使用者輸入兩個正整數a、b（a<=b），輸出從a到b（包含a和b）之間4或9的倍數（一列輸出十個數字、欄寬為4、靠左對齊）以及倍數之個數、總和。",
+  "reference": "4/403.py",
+  "example_submission": "archived/PYA403.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "5\n55\n",
+      "expected_stdout": "8   9   12  16  18  20  24  27  28  32  \n36  40  44  45  48  52  54  \n17\n513\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "1\n40\n",
+      "expected_stdout": "4   8   9   12  16  18  20  24  27  28  \n32  36  40  \n13\n274\n",
+      "expected_files": {}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "402",
+  "title": "不定數迴圈-最小值",
+  "statement": "請撰寫一程式，讓使用者輸入數字，輸入的動作直到輸入值為9999才結束，然後找出其最小值，並輸出最小值。",
+  "reference": "4/402.py",
+  "example_submission": "archived/PYA402.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "29\n100\n948\n377\n-28\n0\n-388\n9999\n",
+      "expected_stdout": "-388\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "7\n9999\n",
+      "expected_stdout": "7\n",
+      "expected_files": {}
+    }
+  ]
+}

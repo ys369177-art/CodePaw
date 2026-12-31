@@ -1,0 +1,28 @@
+{
+  "id": "707",
+  "title": "共同科目",
+  "statement": "請撰寫一程式，輸入X組和Y組各自的科目至集合中，以字串\"end\"作為結束點（集合中不包含字串\"end\"）。請依序分行顯示(1) X組和Y組的所有科目、(2)X組和Y組的共同科目、(3)Y組有但X組沒有的科目，以及(4) X組和Y組彼此沒有的科目（不包含相同科目）。\n\n提示：科目須參考範例輸出樣本，依字母由小至大進行排序。",
+  "reference": "7/707.py",
+  "example_submission": "archived/PYA707.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "case1",
+      "stdin": "Math\nArt\nend\nArt\nMusic\nend\n",
+      "expected_stdout": "Enter group X's subjects:\nEnter group Y's subjects:\n['Art', 'Math', 'Music']\n['Art']\n['Music']\n['Math', 'Music']\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "CS\nend\nMath\nend\n",
+      "expected_stdout": "Enter group X's subjects:\nEnter group Y's subjects:\n['CS', 'Math']\n[]\n['Math']\n['CS', 'Math']\n",
+      "expected_files": {}
+    }
+  ]
+}

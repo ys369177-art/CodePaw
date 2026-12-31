@@ -1,0 +1,28 @@
+{
+  "id": "310",
+  "title": "迴圈公式計算",
+  "statement": "請使用迴圈敘述撰寫一程式，讓使用者輸入正整數n (1 < n)，計算以下公式的總和並顯示結果：\n1/(1**0.5+2**0.5) + 1/(2**0.5+3**0.5) + 1/(3**0.5+4**0.5) + ... + 1/((n-1)**0.5+n**0.5)\n\n提示：輸出結果至小數點後四位。",
+  "reference": "3/310.py",
+  "example_submission": "archived/PYA310.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "8\n",
+      "expected_stdout": "1.8284\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "2\n",
+      "expected_stdout": "0.4142\n",
+      "expected_files": {}
+    }
+  ]
+}

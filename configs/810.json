@@ -1,0 +1,28 @@
+{
+  "id": "810",
+  "title": "最大值與最小值之差",
+  "statement": "請撰寫一程式，首先要求使用者輸入正整數k（1 <= k <= 100），代表有k筆測試資料。每一筆測試資料是一串數字，每個數字之間以一空白區隔，請找出此串列數字中最大值和最小值之間的差。\n\n提示：差值輸出到小數點後第二位。",
+  "reference": "8/810.py",
+  "example_submission": "archived/PYA810.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "case1",
+      "stdin": "1\n1.2 1.2\n",
+      "expected_stdout": "0.00\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "2\n-3 1.5 9\n1.121 2.003\n",
+      "expected_stdout": "12.00\n0.88\n",
+      "expected_files": {}
+    }
+  ]
+}

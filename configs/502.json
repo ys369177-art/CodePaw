@@ -1,0 +1,28 @@
+{
+  "id": "502",
+  "title": "乘積",
+  "statement": "請撰寫一程式，將使用者輸入的兩個整數作為參數傳遞給一個名為compute(x, y)的函式，此函式將回傳x和y的乘積。",
+  "reference": "5/502.py",
+  "example_submission": "archived/PYA502.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "56\n11\n",
+      "expected_stdout": "616\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "3\n7\n",
+      "expected_stdout": "21\n",
+      "expected_files": {}
+    }
+  ]
+}

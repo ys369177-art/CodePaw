@@ -1,0 +1,28 @@
+{
+  "id": "702",
+  "title": "數組合併排序",
+  "statement": "請撰寫一程式，輸入並建立兩組數組，各以-9999為結束點（數組中不包含-9999）。將此兩數組合併並從小到大排序之，顯示排序前的數組和排序後的串列。",
+  "reference": "7/702.py",
+  "example_submission": "archived/PYA702.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "case1",
+      "stdin": "3\n1\n-9999\n2\n4\n-9999\n",
+      "expected_stdout": "Create tuple1:\nCreate tuple2:\nCombined tuple before sorting: (3, 1, 2, 4)\nCombined list after sorting: [1, 2, 3, 4]\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "5\n-9999\n5\n-9999\n",
+      "expected_stdout": "Create tuple1:\nCreate tuple2:\nCombined tuple before sorting: (5, 5)\nCombined list after sorting: [5, 5]\n",
+      "expected_files": {}
+    }
+  ]
+}

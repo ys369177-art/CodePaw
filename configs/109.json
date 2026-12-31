@@ -1,0 +1,28 @@
+{
+  "id": "109",
+  "title": "正五邊形面積計算",
+  "statement": "請撰寫一程式，讓使用者輸入一個正數s，代表正五邊形之邊長，計算並輸出此正五邊形之面積（Area）。\n\n提示1：建議使用import math模組的math.pow及math.tan\n提示2：正五邊形面積的公式：Area = (5*s**2) /(4*math.tan(math.pi/5))\n提示3：輸出浮點數到小數點後第四位。",
+  "reference": "1/109.py",
+  "example_submission": null,
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "5\n",
+      "expected_stdout": "Area = 43.0119\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "1.5\n",
+      "expected_stdout": "Area = 3.8711\n",
+      "expected_files": {}
+    }
+  ]
+}

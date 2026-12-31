@@ -1,0 +1,40 @@
+{
+  "id": "905",
+  "title": "字串資料刪除",
+  "statement": "請撰寫一程式，要求使用者輸入檔案名稱data.txt和一字串s，顯示該檔案的內容。接著刪除檔案中的字串s，顯示刪除後的檔案內容並存檔。",
+  "reference": "9/905.py",
+  "example_submission": null,
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": [
+      "data.txt"
+    ]
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "data.txt\nTomato\n",
+      "expected_stdout": "=== Before the deletion\nApple Kiwi Banana \nTomato Pear Durian \n\n=== After the deletion\nApple Kiwi Banana \n Pear Durian \n\n",
+      "expected_files": {
+        "data.txt": "Apple Kiwi Banana \n Pear Durian \n"
+      },
+      "input_files": {
+        "data.txt": "Apple Kiwi Banana \nTomato Pear Durian \n"
+      }
+    },
+    {
+      "id": "case1",
+      "stdin": "data.txt\nKiwi\n",
+      "expected_stdout": "=== Before the deletion\nApple Kiwi Banana \nTomato Pear Durian \n\n=== After the deletion\nApple  Banana \nTomato Pear Durian \n\n",
+      "expected_files": {
+        "data.txt": "Apple  Banana \nTomato Pear Durian \n"
+      },
+      "input_files": {
+        "data.txt": "Apple Kiwi Banana \nTomato Pear Durian \n"
+      }
+    }
+  ]
+}

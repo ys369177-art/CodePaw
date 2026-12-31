@@ -1,0 +1,28 @@
+{
+  "id": "808",
+  "title": "社會安全碼",
+  "statement": "請撰寫一程式，提示使用者輸入一個社會安全碼SSN，格式為ddd-dd-dddd，d表示數字。若格式完全符合（正確的SSN）則顯示【Valid SSN】，否則顯示【Invalid SSN】。",
+  "reference": "8/808.py",
+  "example_submission": "archived/PYA808.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "329-48-4977\n",
+      "expected_stdout": "Valid SSN\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "123-4A-5678\n",
+      "expected_stdout": "Invalid SSN\n",
+      "expected_files": {}
+    }
+  ]
+}

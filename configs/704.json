@@ -1,0 +1,28 @@
+{
+  "id": "704",
+  "title": "集合條件判斷",
+  "statement": "請撰寫一程式，輸入數個整數並儲存至集合，以輸入-9999為結束點（集合中不包含-9999），最後顯示該集合的長度（Length）、最大值（Max）、最小值（Min）、總和（Sum）。",
+  "reference": "7/704.py",
+  "example_submission": "archived/PYA704.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "34\n-23\n29\n7\n0\n-1\n-9999\n",
+      "expected_stdout": "Length: 6\nMax: 34\nMin: -23\nSum: 46\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "1\n1\n2\n-9999\n",
+      "expected_stdout": "Length: 2\nMax: 2\nMin: 1\nSum: 3\n",
+      "expected_files": {}
+    }
+  ]
+}

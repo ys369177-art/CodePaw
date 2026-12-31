@@ -1,0 +1,28 @@
+{
+  "id": "503",
+  "title": "連加計算",
+  "statement": "請撰寫一程式，讓使用者輸入兩個整數，接著呼叫函式compute()，此函式接收兩個參數a、b，並回傳從a連加到b的和。",
+  "reference": "5/503.py",
+  "example_submission": "archived/PYA503.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "33\n66\n",
+      "expected_stdout": "1683\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "-3\n3\n",
+      "expected_stdout": "0\n",
+      "expected_files": {}
+    }
+  ]
+}

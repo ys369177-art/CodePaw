@@ -1,0 +1,28 @@
+{
+  "id": "510",
+  "title": "費氏數列",
+  "statement": "請撰寫一程式，計算費氏數列（Fibonacci numbers），使用者輸入一正整數num (num>=2)，並將它傳遞給名為compute()的函式，此函式將輸出費氏數列前num個的數值。\n\n提示：費氏數列的某一項數字是其前兩項的和，而且第0項為0，第一項為1，表示方式如下：\nF0 = 0\nF1 = 1\nFn = Fn-1 + Fn-2",
+  "reference": "references/510.py",
+  "example_submission": "archived/PYA510.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "10\n",
+      "expected_stdout": "0 1 1 2 3 5 8 13 21 34 ",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "2\n",
+      "expected_stdout": "0 1 ",
+      "expected_files": {}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "610",
+  "title": "平均溫度",
+  "statement": "請撰寫一程式，讓使用者輸入四週各三天的溫度，接著計算並輸出這四週的平均溫度及最高、最低溫度。\n\n提示1：平均溫度輸出到小數點後第二位。\n提示2：最高溫度及最低溫度的輸出，如為31時，則輸出31，如為31.1時，則輸出31.1。",
+  "reference": "6/610.py",
+  "example_submission": "archived/PYA610.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "case1",
+      "stdin": "1\n2\n3\n4\n5\n6\n7\n8\n9\n10\n11\n12\n",
+      "expected_stdout": "Week 1:\nDay 1:Day 2:Day 3:Week 2:\nDay 1:Day 2:Day 3:Week 3:\nDay 1:Day 2:Day 3:Week 4:\nDay 1:Day 2:Day 3:Average: 6.50\nHighest: 12\nLowest: 1\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "22.5\n22.5\n22.5\n22.5\n22.5\n22.5\n22.5\n22.5\n22.5\n22.5\n22.5\n22.5\n",
+      "expected_stdout": "Week 1:\nDay 1:Day 2:Day 3:Week 2:\nDay 1:Day 2:Day 3:Week 3:\nDay 1:Day 2:Day 3:Week 4:\nDay 1:Day 2:Day 3:Average: 22.50\nHighest: 22.5\nLowest: 22.5\n",
+      "expected_files": {}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "602",
+  "title": "撲克牌總和",
+  "statement": "請撰寫一程式，讓使用者輸入52張牌中的5張，計算並輸出其總和。\n\n提示：J、Q、K以及A分別代表11、12、13以及1。",
+  "reference": "6/602.py",
+  "example_submission": "archived/PYA602.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "5\n10\nK\n3\nA\n",
+      "expected_stdout": "32\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "A\nJ\nQ\nK\n10\n",
+      "expected_stdout": "47\n",
+      "expected_files": {}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "308",
+  "title": "迴圈位數加總",
+  "statement": "請使用迴圈敘述撰寫一程式，要求使用者輸入一個數字，此數字代表後面測試資料的數量。每一筆測試資料是一個正整數（由使用者輸入），將此正整數的每位數全部加總起來。",
+  "reference": "3/308.py",
+  "example_submission": "archived/PYA308.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "case1",
+      "stdin": "1\n9\n",
+      "expected_stdout": "Sum of all digits of 9 is 9\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "3\n123\n1000\n99\n",
+      "expected_stdout": "Sum of all digits of 123 is 6\nSum of all digits of 1000 is 1\nSum of all digits of 99 is 18\n",
+      "expected_files": {}
+    }
+  ]
+}

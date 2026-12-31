@@ -1,0 +1,28 @@
+{
+  "id": "401",
+  "title": "最小值",
+  "statement": "請撰寫一程式，由使用者輸入十個數字，然後找出其最小值，最後輸出最小值。",
+  "reference": "4/401.py",
+  "example_submission": "archived/PYA401.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "23\n57\n48\n2\n99\n70\n9\n65\n35\n88\n",
+      "expected_stdout": "2\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "5\n4\n3\n2\n1\n0\n-1\n-2\n-3\n-4\n",
+      "expected_stdout": "-4\n",
+      "expected_files": {}
+    }
+  ]
+}

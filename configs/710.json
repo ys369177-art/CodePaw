@@ -1,0 +1,28 @@
+{
+  "id": "710",
+  "title": "詞典搜尋",
+  "statement": "請撰寫一程式，為一詞典輸入資料（以輸入鍵值\"end\"作為輸入結束點，詞典中將不包含鍵值\"end\"），再輸入一鍵值並檢視此鍵值是否存在於該詞典中。",
+  "reference": "7/710.py",
+  "example_submission": "archived/PYA710.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "case1",
+      "stdin": "a\n1\nend\na\n",
+      "expected_stdout": "Key: Value: Key: Search key: True\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "a\n1\nend\nb\n",
+      "expected_stdout": "Key: Value: Key: Search key: False\n",
+      "expected_files": {}
+    }
+  ]
+}

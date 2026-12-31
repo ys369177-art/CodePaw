@@ -1,0 +1,28 @@
+{
+  "id": "705",
+  "title": "子集合與超集合",
+  "statement": "請撰寫一程式，依序輸入五個、三個、九個整數，並各自儲存到集合set1、set2、set3中。接著回答：set2是否為set1的子集合（subset）？set3是否為set1的超集合（superset）？",
+  "reference": "7/705.py",
+  "example_submission": "archived/PYA705.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "case1",
+      "stdin": "1\n2\n3\n4\n5\n1\n2\n3\n1\n2\n3\n4\n5\n6\n7\n8\n9\n",
+      "expected_stdout": "Input to set1:\nInput to set2:\nInput to set3:\nset2 is subset of set1: True\nset3 is superset of set1: True\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "1\n2\n3\n4\n5\n6\n7\n8\n2\n3\n4\n5\n6\n7\n8\n9\n10\n",
+      "expected_stdout": "Input to set1:\nInput to set2:\nInput to set3:\nset2 is subset of set1: False\nset3 is superset of set1: False\n",
+      "expected_files": {}
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "906",
+  "title": "字串資料取代",
+  "statement": "請撰寫一程式，要求使用者輸入檔名data.txt、字串s1和字串s2。程式將檔案中的字串s1以s2取代之。",
+  "reference": "9/906.py",
+  "example_submission": null,
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "data.txt\npen\nsneakers\n",
+      "expected_stdout": "=== Before the replacement\nwatch shoes skirt\npen trunks pants\n=== After the replacement\nwatch shoes skirt\nsneakers trunks pants\n",
+      "expected_files": {},
+      "input_files": {
+        "data.txt": "watch shoes skirt\npen trunks pants"
+      }
+    },
+    {
+      "id": "case1",
+      "stdin": "data.txt\nshoes\nboots\n",
+      "expected_stdout": "=== Before the replacement\nwatch shoes skirt\npen trunks pants\n=== After the replacement\nwatch boots skirt\npen trunks pants\n",
+      "expected_files": {},
+      "input_files": {
+        "data.txt": "watch shoes skirt\npen trunks pants"
+      }
+    }
+  ]
+}

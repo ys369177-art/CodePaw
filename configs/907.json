@@ -1,0 +1,34 @@
+{
+  "id": "907",
+  "title": "詳細資料顯示",
+  "statement": "請撰寫一程式，要求使用者輸入檔名read.txt，顯示該檔案的行數、單字數（簡單起見，單字以空白隔開即可，忽略其它標點符號）以及字元數（不含空白）。",
+  "reference": "9/907.py",
+  "example_submission": null,
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "read.txt\n",
+      "expected_stdout": "6 line(s)\n102 word(s)\n614 character(s)\n",
+      "expected_files": {},
+      "input_files": {
+        "read.txt": "What is Python language?\nPython is a widely used high-level, general-purpose, interpreted, dynamic programming language.\nIts design philosophy emphasizes code readability, and its syntax allows programmers to express concepts in fewer lines of code than possible in languages such as C++ or Java.\nPython supports multiple programming paradigms, including object-oriented, imperative and functional programming or procedural styles.\nIt features a dynamic type system and automatic memory management and has a large and comprehensive standard library.\nThe best way we learn anything is by practice and exercise questions. We have started this section for those (beginner to intermediate) who are familiar with Python.\n"
+      }
+    },
+    {
+      "id": "case1",
+      "stdin": "read.txt\n",
+      "expected_stdout": "2 line(s)\n4 word(s)\n15 character(s)\n",
+      "expected_files": {},
+      "input_files": {
+        "read.txt": "Code Paw\nHello fox"
+      }
+    }
+  ]
+}

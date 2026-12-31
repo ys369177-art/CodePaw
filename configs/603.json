@@ -1,0 +1,28 @@
+{
+  "id": "603",
+  "title": "數字排序",
+  "statement": "請撰寫一程式，要求使用者輸入十個數字並存放在串列中。接著由大到小的順序顯示最大的3個數字。",
+  "reference": "6/603.py",
+  "example_submission": "archived/PYA603.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "40\n32\n12\n29\n20\n19\n38\n48\n57\n44\n",
+      "expected_stdout": "57 48 44\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "5\n5\n4\n3\n2\n1\n0\n-1\n-2\n-3\n",
+      "expected_stdout": "5 5 4\n",
+      "expected_files": {}
+    }
+  ]
+}

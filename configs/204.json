@@ -1,0 +1,52 @@
+{
+  "id": "204",
+  "title": "算術運算",
+  "statement": "請使用選擇敘述撰寫一程式，讓使用者輸入兩個整數a、b，然後再輸入一算術運算子 (+、-、*、/、//、%） ，輸出經過運算後的結果。",
+  "reference": "2/204.py",
+  "example_submission": "archived/PYA204.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "30\n20\n*\n",
+      "expected_stdout": "600\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "7\n2\n+\n",
+      "expected_stdout": "9\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "7\n2\n-\n",
+      "expected_stdout": "5\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case3",
+      "stdin": "7\n2\n/\n",
+      "expected_stdout": "3.5\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case4",
+      "stdin": "7\n2\n//\n",
+      "expected_stdout": "3\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case5",
+      "stdin": "7\n2\n%\n",
+      "expected_stdout": "1\n",
+      "expected_files": {}
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "609",
+  "title": "矩陣相加",
+  "statement": "請撰寫一程式，讓使用者建立兩個2*2的矩陣，其內容為從鍵盤輸入的整數，接著輸出這兩個矩陣的內容以及它們相加的結果。",
+  "reference": "6/609.py",
+  "example_submission": "archived/PYA609.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "case1",
+      "stdin": "1\n2\n3\n4\n5\n6\n7\n8\n",
+      "expected_stdout": "Enter matrix 1:\n[1, 1]: [1, 2]: [2, 1]: [2, 2]: Enter matrix 2:\n[1, 1]: [1, 2]: [2, 1]: [2, 2]: Matrix 1:\n1 2 \n3 4 \nMatrix 2:\n5 6 \n7 8 \nSum of 2 matrices:\n6 8 \n10 12 \n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "1\n0\n0\n1\n-1\n0\n0\n-1\n",
+      "expected_stdout": "Enter matrix 1:\n[1, 1]: [1, 2]: [2, 1]: [2, 2]: Enter matrix 2:\n[1, 1]: [1, 2]: [2, 1]: [2, 2]: Matrix 1:\n1 0 \n0 1 \nMatrix 2:\n-1 0 \n0 -1 \nSum of 2 matrices:\n0 0 \n0 0 \n",
+      "expected_files": {}
+    }
+  ]
+}

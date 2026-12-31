@@ -1,0 +1,28 @@
+{
+  "id": "607",
+  "title": "成績計算",
+  "statement": "請撰寫一程式，讓使用者輸入三位學生各五筆成績，接著再計算並輸出每位學生的總分及平均分數。\n\n提示：平均分數輸出到小數點後第二位。",
+  "reference": "6/607.py",
+  "example_submission": "archived/PYA607.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "case1",
+      "stdin": "1\n2\n3\n4\n5\n90\n91\n92\n93\n94\n80\n80\n80\n80\n81\n",
+      "expected_stdout": "The 1st student:\nThe 2nd student:\nThe 3rd student:\nStudent 1\n#Sum 15\n#Average 3.00\nStudent 2\n#Sum 460\n#Average 92.00\nStudent 3\n#Sum 401\n#Average 80.20\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "100\n100\n100\n100\n100\n100\n100\n100\n100\n100\n100\n100\n100\n100\n100\n",
+      "expected_stdout": "The 1st student:\nThe 2nd student:\nThe 3rd student:\nStudent 1\n#Sum 500\n#Average 100.00\nStudent 2\n#Sum 500\n#Average 100.00\nStudent 3\n#Sum 500\n#Average 100.00\n",
+      "expected_files": {}
+    }
+  ]
+}

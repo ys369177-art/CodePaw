@@ -1,0 +1,28 @@
+{
+  "id": "408",
+  "title": "奇偶數個數計算",
+  "statement": "請撰寫一程式，讓使用者輸入十個整數，計算並輸出偶數和奇數的個數。",
+  "reference": "4/408.py",
+  "example_submission": "archived/PYA408.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "69\n48\n19\n91\n83\n22\n18\n37\n82\n40\n",
+      "expected_stdout": "Even numbers: 5\nOdd numbers: 5\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "1\n3\n5\n7\n9\n11\n13\n15\n17\n19\n",
+      "expected_stdout": "Even numbers: 0\nOdd numbers: 10\n",
+      "expected_files": {}
+    }
+  ]
+}

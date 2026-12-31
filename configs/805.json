@@ -1,0 +1,28 @@
+{
+  "id": "805",
+  "title": "字串輸出",
+  "statement": "請撰寫一程式，要求使用者輸入一個長度為6的字串，將此字串分別置於10個欄位的寬度的左邊、中間和右邊，並顯示這三個結果，左右皆以直線 |（Vertical bar）作為邊界。",
+  "reference": "8/805.py",
+  "example_submission": "archived/PYA805.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "python\n",
+      "expected_stdout": "|python    |\n|  python  |\n|    python|\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "FoxPaw\n",
+      "expected_stdout": "|FoxPaw    |\n|  FoxPaw  |\n|    FoxPaw|\n",
+      "expected_files": {}
+    }
+  ]
+}

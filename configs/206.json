@@ -1,0 +1,58 @@
+{
+  "id": "206",
+  "title": "等級判斷",
+  "statement": "請使用選擇敘述撰寫一程式，根據使用者輸入的分數顯示對應的等級。標準如下表所示：\n\n分　數      等級\n80 ~ 100  A\n70 ~ 79   B\n60 ~ 69   C\n<= 59     F",
+  "reference": "2/206.py",
+  "example_submission": "archived/PYA206.py",
+  "compare": {
+    "mode": "exact",
+    "normalize_newlines": true,
+    "encoding": "utf-8",
+    "stdout": true,
+    "files": []
+  },
+  "cases": [
+    {
+      "id": "sample",
+      "stdin": "79\n",
+      "expected_stdout": "B\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case1",
+      "stdin": "59\n",
+      "expected_stdout": "F\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case2",
+      "stdin": "60\n",
+      "expected_stdout": "C\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case3",
+      "stdin": "69\n",
+      "expected_stdout": "C\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case4",
+      "stdin": "70\n",
+      "expected_stdout": "B\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case5",
+      "stdin": "80\n",
+      "expected_stdout": "A\n",
+      "expected_files": {}
+    },
+    {
+      "id": "case6",
+      "stdin": "100\n",
+      "expected_stdout": "A\n",
+      "expected_files": {}
+    }
+  ]
+}

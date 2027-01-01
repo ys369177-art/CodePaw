@@ -62,7 +62,7 @@ def compare_results(
     # 判斷使用者程式碼是否逾時或異常結束
     if submission["timed_out"]:
         return make_result(
-            status="TLS",
+            status="TLE",
             reason="time_limit_exceeded"
         )
     if submission["returncode"] != 0:
